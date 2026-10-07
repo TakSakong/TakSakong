@@ -31,16 +31,3 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white" alt="IntelliJ" />
 </p>
-
----
-
-### 📌 Core Interests & Competencies
-- **Concurrency & Transaction:** 분산 환경 및 다중 스레드 환경에서의 데이터 무결성 보장 (Pessimistic/Optimistic Lock, Distributed Lock)
-- **Database Tuning:** 실행 계획(`EXPLAIN`) 분석을 통한 인덱스 최적화 및 슬로우 쿼리 개선
-- **Software Engineering:** 객체 지향 원칙(SOLID)에 입각한 클린 코드 및 확장성 있는 계층형 아키텍처 설계
-
----
-
-### 📫 Contact
-- **Email:** `k402900@knu.ac.kr`
-- **Portfolio:** *(프로젝트 정리 후 노션/깃허브 링크 추가 예정)*
