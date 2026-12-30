@@ -30,3 +30,8 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white" alt="IntelliJ" />
 </p>
+
+#### Awards
+<p>
+  <span>경북대학교 산학협력프로젝트 경진대회 장려상</span>
+</p>
